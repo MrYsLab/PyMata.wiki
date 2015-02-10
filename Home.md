@@ -62,6 +62,8 @@
     # set up pin modes for both pins with callbacks for each
     board.set_pin_mode(PUSH_BUTTON, board.INPUT, board.DIGITAL, cb_push_button)
     board.set_pin_mode(POTENTIOMETER, board.INPUT, board.ANALOG,
-                       cb_potentiometer)  # A forever loop until user presses Control=c
+                       cb_potentiometer)  
+
+    # A forever loop until user presses Control=c
     while 1:
         pass
