@@ -64,6 +64,6 @@
     board.set_pin_mode(POTENTIOMETER, board.INPUT, board.ANALOG,
                        cb_potentiometer)  
 
-    # A forever loop until user presses Control=c
+    # A forever loop until user presses Control-C
     while 1:
         pass
