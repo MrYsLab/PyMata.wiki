@@ -1,6 +1,9 @@
 # Welcome to the PyMata wiki!
 
-## Below is a simple programming example that illustrates how to use callbacks to monitor an analog and digital input.
+***
+
+
+### Below is a simple programming example that illustrates how to use callbacks to monitor an analog and digital input.
 
     import signal
     import sys
