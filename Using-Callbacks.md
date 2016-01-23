@@ -60,4 +60,3 @@ board.set_pin_mode(POTENTIOMETER, board.INPUT, board.ANALOG,
 while 1:
     pass
 ```
-a
